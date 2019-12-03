@@ -2,4 +2,5 @@
 |:---|:---|:---|:---|
 | Modifications proposées par l'IDE | Presque rien | 1 Go de heap, 16 % de CPU (pics) et entre 10000 et 14000 rafraîchissements par seconde | branche _no-warning_ |
 |virer les synchronized||||
-|staticiser la création des couleurs au début||||
+|calmer les new color||||
+|multithread (un thread dispo choisit une fourmi)||||
