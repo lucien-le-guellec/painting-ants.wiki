@@ -4,3 +4,8 @@
 |virer les synchronized||||
 |calmer les new color||||
 |multithread (un thread dispo choisit une fourmi)||||
+|on|fait|un|morpion ?|
+|||||
+|x|x|o|ex|
+|o|o|x|aequo|
+|x|o|x|!|
